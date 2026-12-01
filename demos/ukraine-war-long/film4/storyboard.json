@@ -1,0 +1,1282 @@
+{
+"dur": 341.338,
+"shots": [
+{
+"a": 0.0,
+"b": 7.24,
+"bg": [
+"ground"
+],
+"ov": [
+"days",
+{
+"at_b": 0.15,
+"at_a": 3.56,
+"stamp_at": 5.76
+}
+],
+"label": false
+},
+{
+"a": 7.24,
+"b": 12.175,
+"bg": [
+"multi",
+[
+[
+"AD_AWANI",
+11.0
+],
+[
+"AD_AWANI",
+23.0
+]
+]
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">2026.11.10</span>阿布扎比 · 俄美乌三方会谈",
+"pos": "tl",
+"small": false
+}
+],
+"label": false
+},
+{
+"a": 12.175,
+"b": 18.625,
+"bg": [
+"vframe",
+"AD_AFR",
+48.8
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">原声</span>乌克兰民众 · Africanews 11/10",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 18.625,
+"b": 21.35,
+"bg": [
+"clip",
+"DRONE",
+15.0
+],
+"ov": [
+"tag",
+{
+"html": "空袭后的乌克兰居民楼",
+"pos": "bl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 21.35,
+"b": 30.5,
+"bg": [
+"ground"
+],
+"ov": [
+"salvo",
+{
+"at": 6.53
+}
+],
+"label": false
+},
+{
+"a": 30.5,
+"b": 32.98,
+"bg": [
+"clip",
+"C22",
+0.5
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">2022.02.24</span>开战",
+"pos": "bl",
+"small": false
+}
+],
+"label": false
+},
+{
+"a": 32.98,
+"b": 37.33,
+"bg": [
+"ground"
+],
+"ov": [
+"fourcards",
+{
+"at": 0.9
+}
+],
+"label": false
+},
+{
+"a": 37.33,
+"b": 40.29,
+"bg": [
+"clip",
+"KZ",
+22.0
+],
+"ov": [
+"chapter",
+{
+"no": "原因一",
+"text": "战场上，进攻变得太贵"
+}
+],
+"label": false
+},
+{
+"a": 40.29,
+"b": 43.68,
+"bg": [
+"clip",
+"C22",
+22.0
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">2022</span>乌克兰东部战壕",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 43.68,
+"b": 47.03,
+"bg": [
+"ground"
+],
+"ov": [
+"uamap",
+{
+"front": true,
+"from23": true,
+"occ": true,
+"chip": true,
+"m_at": 0.3,
+"m_d": 1.8
+}
+],
+"label": false
+},
+{
+"a": 47.03,
+"b": 49.38,
+"bg": [
+"clip",
+"KZ",
+583.0
+],
+"ov": [
+"tag",
+{
+"html": "无人机操作员",
+"pos": "bl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 49.38,
+"b": 54.86,
+"bg": [
+"multi",
+[
+[
+"KZ",
+25.0
+],
+[
+"KZ",
+101.0
+]
+]
+],
+"ov": [
+"tag",
+{
+"html": "道路上方架起防无人机网",
+"pos": "bl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 54.86,
+"b": 60.71,
+"bg": [
+"clip",
+"KZ",
+0.85
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">原声</span>德国之声",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 60.71,
+"b": 63.74,
+"bg": [
+"ground"
+],
+"ov": [
+"uamap",
+{
+"front": true,
+"occ": true,
+"kz": true,
+"kz_at": 0.2,
+"kz_label": "杀伤区",
+"cam0": [
+1300,
+640,
+1.0
+],
+"cam1": [
+1400,
+620,
+1.7
+]
+}
+],
+"label": false
+},
+{
+"a": 63.74,
+"b": 67.19,
+"bg": [
+"clip",
+"KZ",
+178.0
+],
+"ov": null,
+"label": false
+},
+{
+"a": 67.19,
+"b": 70.72,
+"bg": [
+"clip",
+"C23A",
+6.0
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">2023 夏</span>乌军大反攻 · 乌国防部通报",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 70.72,
+"b": 73.995,
+"bg": [
+"clip",
+"C23F",
+36.0
+],
+"ov": null,
+"label": false
+},
+{
+"a": 73.995,
+"b": 78.495,
+"bg": [
+"clip",
+"C23F",
+160.35
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">原声</span>法国 24 台 · 2023 年 6 月",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 78.495,
+"b": 83.36,
+"bg": [
+"ground"
+],
+"ov": [
+"uamap",
+{
+"front": true,
+"from23": true,
+"occ": true,
+"chip": true,
+"m_at": 0.2,
+"m_d": 3.0,
+"cam0": [
+1400,
+600,
+1.6
+],
+"cam1": [
+1440,
+610,
+2.4
+],
+"cities": [
+"波克罗夫斯克"
+]
+}
+],
+"label": false
+},
+{
+"a": 83.36,
+"b": 90.15,
+"bg": [
+"ground"
+],
+"ov": [
+"quotecard",
+{
+"text": "掌握主动的一方，<br>推进速度在历史上都算极慢",
+"sub": "美国战略与国际研究中心（CSIS）"
+}
+],
+"label": false
+},
+{
+"a": 90.15,
+"b": 94.37,
+"bg": [
+"multi",
+[
+[
+"GB_NYP",
+26.0
+],
+[
+"GB_NYP",
+41.0
+],
+[
+"GB_NYP",
+67.0
+]
+]
+],
+"ov": [
+"tag",
+{
+"html": "俄军滑翔炸弹袭击后 · 乌克兰",
+"pos": "bl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 94.37,
+"b": 97.99,
+"bg": [
+"clip",
+"REF_EU",
+9.6
+],
+"ov": [
+"tag",
+{
+"html": "乌军远程无人机袭击俄南部油库",
+"pos": "bl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 97.99,
+"b": 102.205,
+"bg": [
+"ground"
+],
+"ov": [
+"uamap",
+{
+"front": true,
+"occ": true,
+"kz": true,
+"kz_at": 0.1,
+"kz_label": "杀伤区 · 两侧合计约 50–60 公里",
+"cam0": [
+1250,
+650,
+1.05
+],
+"cam1": [
+1250,
+650,
+1.15
+]
+}
+],
+"label": false
+},
+{
+"a": 102.205,
+"b": 111.005,
+"bg": [
+"clip",
+"KZ",
+146.85
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">原声</span>德国之声",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 111.005,
+"b": 116.306,
+"bg": [
+"ground"
+],
+"ov": [
+"headline",
+{
+"html": "比谁更能<span style=\"color:#F3B35A\">撑</span>的消耗战",
+"center": true
+}
+],
+"label": false
+},
+{
+"a": 116.306,
+"b": 119.296,
+"bg": [
+"ground"
+],
+"ov": [
+"chapter",
+{
+"no": "原因二",
+"text": "普京的账本",
+"solo": true
+}
+],
+"label": false
+},
+{
+"a": 119.296,
+"b": 121.506,
+"bg": [
+"clip",
+"REC",
+0.5
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">莫斯科</span>街头征兵广告",
+"pos": "bl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 121.506,
+"b": 126.106,
+"bg": [
+"ground"
+],
+"ov": [
+"ratio",
+{
+"rows": [
+[
+"人口",
+3.4,
+1,
+"3 倍多"
+],
+[
+"经济",
+10,
+1,
+"10 倍以上"
+]
+],
+"at": 2.55
+}
+],
+"label": false
+},
+{
+"a": 126.106,
+"b": 132.876,
+"bg": [
+"ground"
+],
+"ov": [
+"budget",
+{
+"at": 4.32
+}
+],
+"label": false
+},
+{
+"a": 132.876,
+"b": 135.921,
+"bg": [
+"clip",
+"REC",
+50.0
+],
+"ov": [
+"tag",
+{
+"html": "征兵广告：签合同，高额月薪",
+"pos": "bl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 135.921,
+"b": 142.571,
+"bg": [
+"clip",
+"REC",
+95.3
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">原声</span>列瓦达中心 丹尼斯·沃尔科夫 · 法新社",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 142.571,
+"b": 149.586,
+"bg": [
+"ground"
+],
+"ov": [
+"oil",
+{
+"at": 4.325
+}
+],
+"label": false
+},
+{
+"a": 149.586,
+"b": 151.836,
+"bg": [
+"clip",
+"TANK",
+5.0
+],
+"ov": [
+"tag",
+{
+"html": "俄罗斯“影子船队”油轮",
+"pos": "bl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 151.836,
+"b": 160.146,
+"bg": [
+"ground"
+],
+"ov": [
+"deficit",
+{
+"at": 3.68
+}
+],
+"label": false
+},
+{
+"a": 160.146,
+"b": 164.736,
+"bg": [
+"multi",
+[
+[
+"ANNIV2",
+7.5
+],
+[
+"ANNIV2",
+15.5
+]
+]
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">2026.02.24</span>欧盟委员会主席抵达基辅",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 164.736,
+"b": 168.836,
+"bg": [
+"ground"
+],
+"ov": [
+"ledger",
+{
+"a": 0.3,
+"b": 2.21
+}
+],
+"label": false
+},
+{
+"a": 168.836,
+"b": 171.256,
+"bg": [
+"clip",
+"PUT",
+20.0
+],
+"ov": [
+"chapter",
+{
+"no": "原因三",
+"text": "普京的目标没有变"
+}
+],
+"label": false
+},
+{
+"a": 171.256,
+"b": 174.376,
+"bg": [
+"clip",
+"PUT",
+0.5
+],
+"ov": null,
+"label": false
+},
+{
+"a": 174.376,
+"b": 177.516,
+"bg": [
+"clip",
+"PUT",
+28.0
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">2024.06.14</span>普京在俄外交部讲话",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 177.516,
+"b": 184.226,
+"bg": [
+"ground"
+],
+"ov": [
+"uamap",
+{
+"occ": true,
+"front": true,
+"four": true,
+"four_at": [
+0.5,
+1.4,
+2.4,
+3.3
+],
+"cam0": [
+1250,
+700,
+1.25
+],
+"cam1": [
+1300,
+720,
+1.4
+]
+}
+],
+"label": false
+},
+{
+"a": 184.226,
+"b": 195.926,
+"bg": [
+"clip",
+"PUT",
+44.7
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">原声</span>普京 · 2024-06-14 俄外交部",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 195.926,
+"b": 202.686,
+"bg": [
+"ground"
+],
+"ov": [
+"terms",
+{
+"at": 0.2
+}
+],
+"label": false
+},
+{
+"a": 202.686,
+"b": 213.936,
+"bg": [
+"vframe",
+"ZEL",
+0.0
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">原声</span>泽连斯基 · 2026 年 2 月",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 213.936,
+"b": 217.376,
+"bg": [
+"ground"
+],
+"ov": [
+"terms",
+{
+"at": 0,
+"stamp_at": 0.9
+}
+],
+"label": false
+},
+{
+"a": 217.376,
+"b": 220.766,
+"bg": [
+"ground"
+],
+"ov": [
+"headline",
+{
+"html": "真没接近过吗？",
+"center": true
+}
+],
+"label": false
+},
+{
+"a": 220.766,
+"b": 226.736,
+"bg": [
+"clip",
+"IST_PPN",
+2.0
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">2022.03</span>伊斯坦布尔谈判 · 现场报道",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 226.736,
+"b": 232.076,
+"bg": [
+"vframe",
+"AK_ELP",
+8.0
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">2025.08.15</span>阿拉斯加 · 特朗普与普京",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 232.076,
+"b": 237.426,
+"bg": [
+"ground"
+],
+"ov": [
+"talks",
+{
+"at": [
+0.1,
+0.45,
+0.9
+]
+}
+],
+"label": false
+},
+{
+"a": 237.426,
+"b": 252.056,
+"bg": [
+"clip",
+"AD_END",
+1.65
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">原声</span>euronews · 11/11",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 252.056,
+"b": 258.994,
+"bg": [
+"ground"
+],
+"ov": [
+"quotecard",
+{
+"text": "只要俄罗斯还相信自己能赢，<br>谈判就很难成功",
+"sub": "英国国际战略研究所（IISS）· 2026 年 2 月"
+}
+],
+"label": false
+},
+{
+"a": 258.994,
+"b": 261.994,
+"bg": [
+"ground"
+],
+"ov": [
+"chapter",
+{
+"no": "原因四",
+"text": "谁都输不起",
+"solo": true
+}
+],
+"label": false
+},
+{
+"a": 261.994,
+"b": 265.334,
+"bg": [
+"clip",
+"ANNIV",
+30.0
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">2026.02.24</span>开战四周年 · 基辅",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 265.334,
+"b": 270.339,
+"bg": [
+"multi",
+[
+[
+"ANNEX",
+1.0
+],
+[
+"ANNEX",
+26.0
+]
+]
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">2022.09.30</span>普京宣布将四州“并入”俄罗斯",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 270.339,
+"b": 280.589,
+"bg": [
+"clip",
+"ANNEX",
+35.8
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">原声</span>普京 · 2022-09-30（euronews 英语同传）",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 280.589,
+"b": 287.704,
+"bg": [
+"multi",
+[
+[
+"ANNIV",
+7.5
+],
+[
+"ANNIV",
+16.0
+],
+[
+"ANNIV",
+38.0
+]
+]
+],
+"ov": [
+"tag",
+{
+"html": "乌克兰 · 悼念阵亡者",
+"pos": "bl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 287.704,
+"b": 297.064,
+"bg": [
+"multi",
+[
+[
+"ANNIV2",
+22.0
+],
+[
+"ANNIV2",
+31.0
+],
+[
+"ANNIV2",
+45.0
+]
+]
+],
+"ov": [
+"tag",
+{
+"html": "西方：援助给多少？",
+"pos": "bl",
+"small": false
+}
+],
+"label": false
+},
+{
+"a": 297.064,
+"b": 301.734,
+"bg": [
+"ground"
+],
+"ov": [
+"scale",
+{
+"at": 2.56
+}
+],
+"label": false
+},
+{
+"a": 301.734,
+"b": 309.144,
+"bg": [
+"vframe",
+"ZEL_FR",
+2.0
+],
+"ov": [
+"tag",
+{
+"html": "泽连斯基：可以考虑沿现有战线停火",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 309.144,
+"b": 313.074,
+"bg": [
+"clip",
+"AD_END",
+100.0
+],
+"ov": [
+"tag",
+{
+"html": "克里姆林宫：年底前可能还有新一轮谈判",
+"pos": "bl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 313.074,
+"b": 322.644,
+"bg": [
+"multi",
+[
+[
+"ZNPP",
+11.5
+],
+[
+"ZNPP",
+22.5
+],
+[
+"ZNPP",
+33.0
+]
+]
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">12/01</span>俄方提议 12/5 起核电站附近局部停火 · 乌方未答应",
+"pos": "bl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 322.644,
+"b": 325.544,
+"bg": [
+"clip",
+"DRONE",
+30.0
+],
+"ov": null,
+"label": false
+},
+{
+"a": 325.544,
+"b": 330.934,
+"bg": [
+"ground"
+],
+"ov": [
+"sincetl",
+{
+"text": "谁先撑不住？",
+"at": 3.37
+}
+],
+"label": false
+},
+{
+"a": 330.934,
+"b": 336.338,
+"bg": [
+"ground"
+],
+"ov": [
+"uamap",
+{
+"intro": true,
+"occ": "grow",
+"front": "draw",
+"cap": "它会在 2027 年停下来吗？",
+"cap_at": 0.8
+}
+],
+"label": false
+},
+{
+"a": 336.338,
+"b": 341.338,
+"bg": [
+"ground"
+],
+"ov": [
+"endwar",
+{}
+],
+"label": false
+}
+],
+"cuts": [
+7.24,
+9.707,
+12.175,
+18.625,
+21.35,
+30.5,
+32.98,
+37.33,
+40.29,
+43.68,
+47.03,
+49.38,
+52.12,
+54.86,
+60.71,
+63.74,
+67.19,
+70.72,
+73.995,
+78.495,
+83.36,
+90.15,
+91.557,
+92.963,
+94.37,
+97.99,
+102.205,
+111.005,
+116.306,
+119.296,
+121.506,
+126.106,
+132.876,
+135.921,
+142.571,
+149.586,
+151.836,
+160.146,
+162.441,
+164.736,
+168.836,
+171.256,
+174.376,
+177.516,
+184.226,
+195.926,
+202.686,
+213.936,
+217.376,
+220.766,
+226.736,
+232.076,
+237.426,
+252.056,
+258.994,
+261.994,
+265.334,
+267.837,
+270.339,
+280.589,
+282.961,
+285.332,
+287.704,
+290.824,
+293.944,
+297.064,
+301.734,
+309.144,
+313.074,
+316.264,
+319.454,
+322.644,
+325.544,
+330.934,
+336.338
+]
+}
