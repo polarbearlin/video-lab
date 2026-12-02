@@ -66,6 +66,10 @@ BITES = {
               'Lose money for the firm and I will be understanding. Lose a shred of reputation for the firm and I will be ruthless.', '巴菲特 · 1991 年国会作证（HBO《成为沃伦·巴菲特》）'),
     (1, 65): ('D_ACM', 59.35, 70.25, '“您在奥马哈这栋房子住了多久？”“五十多年吧。”“想过换栋大房子吗？”“没有，我在这儿挺开心。”',
               "You live in the same house… for how long now? — A little over 50 years. — Ever tempted to build one of those bigger houses? — No, I'm happy where I am.", '巴菲特 · 采访'),
+    (1, 67): ('HBO', 256.80, 266.30, '“3.17 美元是培根鸡蛋芝士饼。不过今天早上大盘跌了，我就不点 3.17 了，点 2.95 那份。”',
+              "317 is a bacon, egg and cheese biscuit. But the market's down this morning, so I think I'll pass up the 317 and go with the 295.", '巴菲特 · HBO《成为沃伦·巴菲特》'),
+    (1, 72): ('HBO', 1353.75, 1365.95, '“我办公室里，你看不到内布拉斯加大学的学位，也看不到哥伦比亚大学的硕士学位，但能看到卡耐基课程那张小证书。”',
+              "In my office, you will not see the degree I got from the University of Nebraska… But you'll see the little award certificate I got from the Dale Carnegie course.", '巴菲特 · HBO《成为沃伦·巴菲特》'),
     (1, 73): ('D_ACM', 70.20, 76.30, '“成功是得到你想要的，幸福是想要你得到的。”',
               'Success is getting what you want and happiness is wanting what you get.', '巴菲特'),
 }
@@ -155,8 +159,14 @@ def build_subs():
                 tt += d
     for pc in PIECES:
         if pc[0] == 'bite':
-            zh, d = pc[5], pc[3] - pc[2]
-            subs.append((pc[4], pc[4] + d, f'{zh}\\N{{\\fs26\\c&HB4B4B4&}}{pc[6]}'))
+            zh, d = pc[5], pc[3] - pc[2]          # 长原声：中文拆成几行依次出，英文太长就不挂
+            cs = chunks(zh.strip('“”'), 17); n = sum(len(c) for c in cs); tt = pc[4]
+            for k, c in enumerate(cs):
+                dd = d * len(c) / n
+                line_ = ('“' if k == 0 else '') + c.rstrip('，；。') + ('”' if k == len(cs) - 1 else '')
+                if len(pc[6]) <= 75 and len(cs) == 1:
+                    line_ += f'\\N{{\\fs26\\c&HB4B4B4&}}{pc[6]}'
+                subs.append((tt, tt + dd, line_)); tt += dd
     return sorted(subs)
 
 
