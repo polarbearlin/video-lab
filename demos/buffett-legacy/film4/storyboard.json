@@ -1,0 +1,871 @@
+{
+"dur": 313.54,
+"shots": [
+{
+"a": 0.0,
+"b": 3.72,
+"bg": [
+"ground"
+],
+"ov": [
+"headline",
+{
+"html": "三四十岁，<span style=\"color:#F3B35A\">还没暴富</span>？",
+"center": true
+}
+],
+"label": false
+},
+{
+"a": 3.72,
+"b": 10.86,
+"bg": [
+"ground"
+],
+"ov": [
+"wealth",
+{
+"d": 2.6,
+"hl_at": 4.23
+}
+],
+"label": false
+},
+{
+"a": 10.86,
+"b": 13.704,
+"bg": [
+"clip",
+"D_EU",
+23.0
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">2026.12.01</span>巴菲特在奥马哈去世，96 岁",
+"pos": "tl",
+"small": false
+}
+],
+"label": false
+},
+{
+"a": 13.704,
+"b": 19.913,
+"bg": [
+"ground"
+],
+"ov": [
+"quotecard",
+{
+"text": "“等我死了，<br>伯克希尔的股价大概会涨。”",
+"sub": "巴菲特 · 2017 年"
+}
+],
+"label": false
+},
+{
+"a": 19.913,
+"b": 23.68,
+"bg": [
+"ground"
+],
+"ov": [
+"headline",
+{
+"html": "第二天盘前：<span style=\"color:#E8341F\">不涨反跌</span>",
+"center": true
+}
+],
+"label": false
+},
+{
+"a": 23.68,
+"b": 31.37,
+"bg": [
+"multi",
+[
+[
+"D_EU",
+70.0
+],
+[
+"D_ACM",
+10.5
+]
+]
+],
+"ov": null,
+"label": false
+},
+{
+"a": 31.37,
+"b": 34.61,
+"bg": [
+"clip",
+"D_ACM",
+62.0
+],
+"ov": null,
+"label": false
+},
+{
+"a": 34.61,
+"b": 39.36,
+"bg": [
+"clip",
+"D_ACM",
+0.0
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">原声</span>巴菲特 · 采访（ACM 讣告新闻）",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 39.36,
+"b": 45.207,
+"bg": [
+"ground"
+],
+"ov": [
+"worries",
+{
+"words": [
+"怕套牢",
+"更怕踏空"
+],
+"title": "人到中年，最怕两件事",
+"at": [
+0.8,
+5.36
+]
+}
+],
+"label": false
+},
+{
+"a": 45.207,
+"b": 48.493,
+"bg": [
+"clip",
+"D_BZ",
+29.5
+],
+"ov": null,
+"label": false
+},
+{
+"a": 48.493,
+"b": 52.15,
+"bg": [
+"clip",
+"OMAHA",
+50.0
+],
+"ov": [
+"tag",
+{
+"html": "少年巴菲特（资料照片）",
+"pos": "bl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 52.15,
+"b": 73.346,
+"bg": [
+"ground"
+],
+"ov": [
+"stock11",
+{
+"at": [
+0.8,
+5.42,
+9.143,
+13.491
+]
+}
+],
+"label": false
+},
+{
+"a": 73.346,
+"b": 79.82,
+"bg": [
+"ground"
+],
+"ov": [
+"taxform",
+{
+"at": 2.774
+}
+],
+"label": false
+},
+{
+"a": 79.82,
+"b": 84.093,
+"bg": [
+"clip",
+"D_EU",
+22.0
+],
+"ov": null,
+"label": false
+},
+{
+"a": 84.093,
+"b": 88.76,
+"bg": [
+"ground"
+],
+"ov": [
+"missed",
+{
+"at": [
+0.2,
+0.9,
+2.4
+]
+}
+],
+"label": false
+},
+{
+"a": 88.76,
+"b": 96.01,
+"bg": [
+"ground"
+],
+"ov": [
+"quotecard",
+{
+"text": "只做自己看得懂的事，<br>看不懂的，再热也不碰。",
+"sub": "巴菲特的能力圈"
+}
+],
+"label": false
+},
+{
+"a": 96.01,
+"b": 103.88,
+"bg": [
+"ground"
+],
+"ov": [
+"worries",
+{
+"words": [
+"赌气"
+],
+"at": [
+0.3
+],
+"title": "三四十岁最贵的坑"
+}
+],
+"label": false
+},
+{
+"a": 103.88,
+"b": 107.15,
+"bg": [
+"ground"
+],
+"ov": [
+"headline",
+{
+"html": "一笔最贵的<span style=\"color:#F3B35A\">“情绪税”</span>",
+"center": true
+}
+],
+"label": false
+},
+{
+"a": 107.15,
+"b": 110.71,
+"bg": [
+"clip",
+"TRIB",
+37.0
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">1962</span>一家快关门的纺织厂 · 伯克希尔·哈撒韦",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 110.71,
+"b": 120.163,
+"bg": [
+"ground"
+],
+"ov": [
+"twoprice",
+{
+"at": 2.427,
+"stamp_at": 6.37
+}
+],
+"label": false
+},
+{
+"a": 120.163,
+"b": 127.937,
+"bg": [
+"ground"
+],
+"ov": [
+"counter",
+{
+"value": 2000,
+"unit": " 亿美元",
+"sub": "这口气的代价（巴菲特自己估算）"
+}
+],
+"label": false
+},
+{
+"a": 127.937,
+"b": 145.641,
+"bg": [
+"ground"
+],
+"ov": [
+"cigar",
+{
+"at": 11.223
+}
+],
+"label": false
+},
+{
+"a": 145.641,
+"b": 151.12,
+"bg": [
+"ground"
+],
+"ov": [
+"counter",
+{
+"value": 2500,
+"unit": " 万美元",
+"sub": "1972 · 买下喜诗糖果，后来赚回几十亿美元"
+}
+],
+"label": false
+},
+{
+"a": 151.12,
+"b": 154.75,
+"bg": [
+"clip",
+"D_EU",
+57.0
+],
+"ov": [
+"tag",
+{
+"html": "可口可乐 · 苹果",
+"pos": "bl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 154.75,
+"b": 157.07,
+"bg": [
+"ground"
+],
+"ov": [
+"headline",
+{
+"html": "选对路，比<span style=\"color:#F3B35A\">硬扛</span>重要",
+"center": true
+}
+],
+"label": false
+},
+{
+"a": 157.07,
+"b": 162.4,
+"bg": [
+"ground"
+],
+"ov": [
+"worries",
+{
+"words": [
+"怕犯错",
+"被面子绑架"
+],
+"title": "中年的两个陷阱",
+"at": [
+0.8,
+4.606
+]
+}
+],
+"label": false
+},
+{
+"a": 162.4,
+"b": 168.754,
+"bg": [
+"clip",
+"D_ACM",
+30.0
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">1993</span>用伯克希尔股票买下德克斯特鞋业",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 168.754,
+"b": 175.259,
+"bg": [
+"ground"
+],
+"ov": [
+"quotecard",
+{
+"text": "“这是我做过<br>最糟糕的一笔交易。”",
+"sub": "巴菲特谈德克斯特鞋业"
+}
+],
+"label": false
+},
+{
+"a": 175.259,
+"b": 178.685,
+"bg": [
+"ground"
+],
+"ov": [
+"headline",
+{
+"html": "钱亏了可以认，<span style=\"color:#F3B35A\">底线不能丢</span>",
+"center": true
+}
+],
+"label": false
+},
+{
+"a": 178.685,
+"b": 191.8,
+"bg": [
+"multi",
+[
+[
+"SAL_HBO",
+196.0
+],
+[
+"SAL_HBO",
+312.0
+],
+[
+"SAL_HBO",
+330.0
+]
+]
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">1991.09.04</span>美国国会听证 · 所罗门兄弟丑闻",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 191.8,
+"b": 198.1,
+"bg": [
+"clip",
+"SAL_HBO",
+353.85
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">原声</span>巴菲特 · 1991 年国会作证（HBO《成为沃伦·巴菲特》）",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 198.1,
+"b": 200.71,
+"bg": [
+"ground"
+],
+"ov": [
+"headline",
+{
+"html": "名声，永远比钱<span style=\"color:#F3B35A\">难赚</span>",
+"center": true
+}
+],
+"label": false
+},
+{
+"a": 200.71,
+"b": 203.27,
+"bg": [
+"ground"
+],
+"ov": [
+"headline",
+{
+"html": "面子？",
+"center": true
+}
+],
+"label": false
+},
+{
+"a": 203.27,
+"b": 209.04,
+"bg": [
+"clip",
+"OMAHA",
+16.0
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">1958</span>奥马哈的老房子 · 31500 美元",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 209.04,
+"b": 220.24,
+"bg": [
+"clip",
+"D_ACM",
+59.35
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">原声</span>巴菲特 · 采访",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 220.24,
+"b": 225.11,
+"bg": [
+"ground"
+],
+"ov": [
+"mcd",
+{
+"at": 3.049
+}
+],
+"label": false
+},
+{
+"a": 225.11,
+"b": 230.57,
+"bg": [
+"ground"
+],
+"ov": [
+"coke",
+{
+"at": 1.97
+}
+],
+"label": false
+},
+{
+"a": 230.57,
+"b": 237.77,
+"bg": [
+"ground"
+],
+"ov": [
+"cert",
+{
+"at": 4.632
+}
+],
+"label": false
+},
+{
+"a": 237.77,
+"b": 242.455,
+"bg": [
+"clip",
+"D_ACM",
+50.0
+],
+"ov": null,
+"label": false
+},
+{
+"a": 242.455,
+"b": 248.855,
+"bg": [
+"clip",
+"D_ACM",
+70.2
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">原声</span>巴菲特",
+"pos": "tl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 248.855,
+"b": 255.75,
+"bg": [
+"ground"
+],
+"ov": [
+"headline",
+{
+"html": "普通人，<span style=\"color:#F3B35A\">还有机会吗</span>？",
+"center": true
+}
+],
+"label": false
+},
+{
+"a": 255.75,
+"b": 271.85,
+"bg": [
+"ground"
+],
+"ov": [
+"bet",
+{
+"d": 2.0
+}
+],
+"label": false
+},
+{
+"a": 271.85,
+"b": 278.25,
+"bg": [
+"clip",
+"D_EU",
+76.0
+],
+"ov": [
+"tag",
+{
+"html": "伯克希尔股东大会",
+"pos": "bl",
+"small": true
+}
+],
+"label": false
+},
+{
+"a": 278.25,
+"b": 283.641,
+"bg": [
+"ground"
+],
+"ov": [
+"counter",
+{
+"value": 99,
+"unit": "%",
+"sub": "承诺捐出的财富"
+}
+],
+"label": false
+},
+{
+"a": 283.641,
+"b": 289.38,
+"bg": [
+"ground"
+],
+"ov": [
+"handover",
+{
+"a": 0.3,
+"b": 3.513
+}
+],
+"label": false
+},
+{
+"a": 289.38,
+"b": 292.998,
+"bg": [
+"ground"
+],
+"ov": [
+"quotecard",
+{
+"text": "别人贪婪的时候恐惧，<br>别人恐惧的时候贪婪。",
+"sub": "巴菲特"
+}
+],
+"label": false
+},
+{
+"a": 292.998,
+"b": 297.102,
+"bg": [
+"ground"
+],
+"ov": [
+"quotecard",
+{
+"text": "只有退潮的时候，<br>才知道谁在裸泳。",
+"sub": "巴菲特"
+}
+],
+"label": false
+},
+{
+"a": 297.102,
+"b": 300.76,
+"bg": [
+"multi",
+[
+[
+"D_EU",
+0.5
+],
+[
+"TRIB",
+1.0
+]
+]
+],
+"ov": null,
+"label": false
+},
+{
+"a": 300.76,
+"b": 308.54,
+"bg": [
+"ground"
+],
+"ov": [
+"life",
+{
+"text": "慢慢变富",
+"sub": "时间是最好的朋友",
+"at": 7.08
+}
+],
+"label": false
+},
+{
+"a": 308.54,
+"b": 313.54,
+"bg": [
+"ground"
+],
+"ov": [
+"endbf",
+{}
+],
+"label": false
+}
+],
+"cuts": [
+3.72,
+10.86,
+13.704,
+19.913,
+23.68,
+27.525,
+31.37,
+34.61,
+39.36,
+45.207,
+48.493,
+52.15,
+73.346,
+79.82,
+84.093,
+88.76,
+96.01,
+103.88,
+107.15,
+110.71,
+120.163,
+127.937,
+145.641,
+151.12,
+154.75,
+157.07,
+162.4,
+168.754,
+175.259,
+178.685,
+183.057,
+187.428,
+191.8,
+198.1,
+200.71,
+203.27,
+209.04,
+220.24,
+225.11,
+230.57,
+237.77,
+242.455,
+248.855,
+255.75,
+271.85,
+278.25,
+283.641,
+289.38,
+292.998,
+297.102,
+298.931,
+300.76,
+308.54
+]
+}
