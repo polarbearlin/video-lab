@@ -1,0 +1,1576 @@
+{
+"dur": 333.722,
+"shots": [
+{
+"a": 0.0,
+"b": 3.37,
+"bg": [
+"multi",
+[
+[
+"P_EFFECT",
+40.0
+],
+[
+"XY20",
+64.0
+]
+]
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">2026.12</span>平台涉税信息报送",
+"pos": "tl",
+"small": false
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 3.37,
+"b": 4.926,
+"bg": [
+"multi",
+[
+[
+"XY26",
+34.0
+],
+[
+"XY26",
+46.0
+]
+]
+],
+"ov": null,
+"label": false,
+"dim": false
+},
+{
+"a": 4.926,
+"b": 7.315,
+"bg": [
+"multi",
+[
+[
+"XY21",
+42.0
+],
+[
+"XY20",
+40.0
+]
+]
+],
+"ov": [
+"tag",
+{
+"html": "闲鱼 · 千岛 · 转转",
+"pos": "bl",
+"small": true
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 7.315,
+"b": 9.148,
+"bg": [
+"clip",
+"APP19",
+26.5
+],
+"ov": [
+"tag",
+{
+"html": "个税 App",
+"pos": "bl",
+"small": true
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 9.148,
+"b": 17.648,
+"bg": [
+"ground"
+],
+"ov": [
+"mockstat",
+{}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 17.648,
+"b": 22.87,
+"bg": [
+"multi",
+[
+[
+"HQB",
+70.0
+],
+[
+"XY26",
+24.0
+]
+]
+],
+"ov": null,
+"label": false,
+"dim": false
+},
+{
+"a": 22.87,
+"b": 26.741,
+"bg": [
+"ground"
+],
+"ov": [
+"appshot",
+{
+"imgs": [
+{
+"src": "assets/app_tax39.png",
+"iw": 479,
+"hl": [
+[
+10,
+755,
+460,
+60
+]
+],
+"hl_at": [
+0.6
+]
+}
+],
+"w": 440,
+"tag": "有人点进申报页：<b>应补税 39 元</b>",
+"tag_at": 0.9
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 26.741,
+"b": 28.5,
+"bg": [
+"multi",
+[
+[
+"XY20",
+52.0
+],
+[
+"XY20",
+30.0
+]
+]
+],
+"ov": [
+"headline",
+{
+"html": "先别<span style=\"color:#F3B35A\">自己吓自己</span>",
+"center": true
+}
+],
+"label": false,
+"dim": true
+},
+{
+"a": 28.5,
+"b": 32.722,
+"bg": [
+"ground"
+],
+"ov": [
+"doc",
+{
+"img": "assets/app_official.jpg",
+"w": 906,
+"hl": [
+[
+60,
+150,
+0,
+40
+]
+],
+"tr": "国家税务总局 · <b>二手交易个人所得税相关问答</b>",
+"tr_y": 40,
+"src": "国家税务总局税费服务平台 2026-12-04",
+"tr_x": null,
+"focus": [
+450,
+300
+]
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 32.722,
+"b": 46.56,
+"bg": [
+"ground"
+],
+"ov": [
+"worries",
+{
+"words": [
+"为什么？",
+"谁该慌？",
+"变天了？"
+],
+"title": "几分钟，把这事儿扒透",
+"at": [
+2.652,
+5.059,
+7.856
+]
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 46.56,
+"b": 55.52,
+"bg": [
+"ground"
+],
+"ov": [
+"doc",
+{
+"img": "assets/doc_gov_rule.png",
+"w": 2232,
+"hl": [
+[
+349,
+528,
+480,
+34
+]
+],
+"tr": "<b>国务院令第 810 号</b> · 2025 年 6 月公布",
+"tr_y": 600,
+"src": "来源：中国政府网",
+"tr_x": 360,
+"hl2": [
+[
+1510,
+1591,
+128,
+34
+],
+[
+1670,
+1591,
+128,
+34
+]
+],
+"tr2": "平台要报送经营者的<b>身份信息、收入信息</b>",
+"tr2_y": 1660,
+"focus": [
+590,
+540
+],
+"focus2": [
+1500,
+1600
+]
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 55.52,
+"b": 62.085,
+"bg": [
+"ground"
+],
+"ov": [
+"flow",
+{}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 62.085,
+"b": 72.235,
+"bg": [
+"clip",
+"P_FIRST",
+7.35
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">原声</span>央视《朝闻天下》· 2025-10-17",
+"pos": "tl",
+"small": true
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 72.235,
+"b": 74.37,
+"bg": [
+"multi",
+[
+[
+"P_DRAFT",
+50.0
+]
+]
+],
+"ov": [
+"headline",
+{
+"html": "两颗<span style=\"color:#F3B35A\">定心丸</span>",
+"center": true
+}
+],
+"label": false,
+"dim": true
+},
+{
+"a": 74.37,
+"b": 79.37,
+"bg": [
+"ground"
+],
+"ov": [
+"appshot",
+{
+"imgs": [
+{
+"src": "assets/app_detail.png",
+"iw": 480,
+"hl": [
+[
+18,
+420,
+444,
+84
+]
+],
+"hl_at": [
+0.9
+]
+}
+],
+"w": 440,
+"tag": "这只是<b>平台报送的记录</b>，不是催税账单",
+"tag_at": 1.0
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 79.37,
+"b": 86.58,
+"bg": [
+"multi",
+[
+[
+"XY21",
+60.0
+],
+[
+"XY26",
+90.0
+]
+]
+],
+"ov": [
+"quotecard",
+{
+"text": "平台报送：收入总额 · 退款金额 · 收入净额<br>退了款的订单，不算净收入",
+"sub": "国家税务总局 2025 年第 15 号公告"
+}
+],
+"label": false,
+"dim": true
+},
+{
+"a": 86.58,
+"b": 90.7,
+"bg": [
+"ground"
+],
+"ov": [
+"flow",
+{
+"stamp_at": 0.6
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 90.7,
+"b": 97.964,
+"bg": [
+"ground"
+],
+"ov": [
+"twoword",
+{
+"a": "处理闲置回血",
+"b": "变相做生意",
+"at": 5.05
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 97.964,
+"b": 101.444,
+"bg": [
+"ground"
+],
+"ov": [
+"doc",
+{
+"img": "assets/doc_sgh_case.png",
+"w": 2400,
+"hl": [
+[
+537,
+598,
+116,
+40
+],
+[
+1337,
+598,
+116,
+40
+]
+],
+"tr": "上海税务“申税小微”的案例",
+"tr_y": 680,
+"src": "来源：上观新闻转载“申税小微”",
+"tr_x": 500,
+"focus": [
+1000,
+610
+]
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 101.444,
+"b": 106.534,
+"bg": [
+"ground"
+],
+"ov": [
+"threelines",
+{
+"at": [
+0.2,
+0.5,
+0.8
+],
+"v_delay": 0.4
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 106.534,
+"b": 111.384,
+"bg": [
+"multi",
+[
+[
+"TRADEIN",
+26.0
+],
+[
+"TRADEIN",
+40.0
+]
+]
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">第一类</span>普通人折价断舍离",
+"pos": "tl",
+"small": false
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 111.384,
+"b": 118.164,
+"bg": [
+"ground"
+],
+"ov": [
+"receipt",
+{
+"item": "手机 · 用了两年",
+"buy": 6000,
+"sell": 2000,
+"calc": [
+"2000 − 6000",
+"= −4000",
+"亏了，没有所得"
+],
+"verdict": "不交个税",
+"good": true,
+"b_at": 1.4,
+"calc_at": 2.6,
+"stamp_at": 5.2,
+"tag": "上海税务的例子"
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 118.164,
+"b": 122.834,
+"bg": [
+"multi",
+[
+[
+"XY20",
+30.0
+]
+]
+],
+"ov": [
+"quotecard",
+{
+"text": "个人销售自己使用过的物品<br>免征增值税",
+"sub": "《增值税法》第二十四条 · 2026 年 1 月 1 日起施行"
+}
+],
+"label": false,
+"dim": true
+},
+{
+"a": 122.834,
+"b": 129.109,
+"bg": [
+"ground"
+],
+"ov": [
+"doc",
+{
+"img": "assets/doc_qa.png",
+"w": 1360,
+"hl": [
+[
+982,
+598,
+342,
+40
+],
+[
+716,
+662,
+342,
+40
+]
+],
+"tr": "折价出售个人闲置物品，<b>无需缴纳个税</b>",
+"tr_y": 520,
+"src": "来源：国家税务总局 12366 热点问答（新京报转载）2026-12-04",
+"tr_x": 330,
+"focus": [
+900,
+640
+]
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 129.109,
+"b": 132.759,
+"bg": [
+"clip",
+"HQB",
+36.4
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">原声</span>深圳华强北 · 消费者 · 央视财经 2026-10",
+"pos": "tl",
+"small": true
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 132.759,
+"b": 136.554,
+"bg": [
+"multi",
+[
+[
+"HQB",
+26.0
+],
+[
+"HQB",
+52.0
+]
+]
+],
+"ov": [
+"headline",
+{
+"html": "真正要交税的，是<span style=\"color:#F3B35A\">后面这两类</span>",
+"center": true
+}
+],
+"label": false,
+"dim": true
+},
+{
+"a": 136.554,
+"b": 139.714,
+"bg": [
+"clip",
+"TICKET",
+18.5
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">第二类</span>加价倒手赚差价",
+"pos": "tl",
+"small": false
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 139.714,
+"b": 142.444,
+"bg": [
+"multi",
+[
+[
+"TICKET",
+28.0
+],
+[
+"TICKET",
+47.0
+]
+]
+],
+"ov": null,
+"label": false,
+"dim": false
+},
+{
+"a": 142.444,
+"b": 148.924,
+"bg": [
+"ground"
+],
+"ov": [
+"receipt",
+{
+"item": "演唱会门票（举例）",
+"a_head": "RECEIPT · 买入",
+"buy": 800,
+"sell": 1500,
+"calc": [
+"1500 − 800 = 700",
+"700 × 20%",
+"= 140 元"
+],
+"verdict": "差价交 20%",
+"b_at": 0.7,
+"calc_at": 1.6,
+"stamp_at": 4.0
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 148.924,
+"b": 152.074,
+"bg": [
+"ground"
+],
+"ov": [
+"doc",
+{
+"img": "assets/doc_qa.png",
+"w": 1360,
+"hl": [
+[
+1096,
+662,
+228,
+40
+],
+[
+60,
+726,
+456,
+40
+]
+],
+"tr": "高于原价：按<b>财产转让所得</b>自行申报",
+"tr_y": 780,
+"src": "来源：国家税务总局 12366 热点问答（新京报转载）2026-12-04",
+"tr_x": 200,
+"focus": [
+700,
+690
+]
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 152.074,
+"b": 154.244,
+"bg": [
+"multi",
+[
+[
+"APP19",
+28.0
+]
+]
+],
+"ov": [
+"headline",
+{
+"html": "而且要<span style=\"color:#F3B35A\">自行申报</span>",
+"center": true
+}
+],
+"label": false,
+"dim": true
+},
+{
+"a": 154.244,
+"b": 160.894,
+"bg": [
+"multi",
+[
+[
+"HQB",
+13.0
+],
+[
+"HQB",
+39.5
+],
+[
+"HQB",
+82.0
+]
+]
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">第三类</span>职业二道贩子",
+"pos": "tl",
+"small": false
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 160.894,
+"b": 162.844,
+"bg": [
+"ground"
+],
+"ov": [
+"doc",
+{
+"img": "assets/doc_sgh_case.png",
+"w": 2400,
+"hl": [
+[
+681,
+1192,
+144,
+40
+]
+],
+"tr": "长期收购手机，<b>简单维修</b>后再卖",
+"tr_y": 1260,
+"src": "来源：上观新闻转载“申税小微”",
+"tr_x": 500,
+"focus": [
+760,
+1210
+]
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 162.844,
+"b": 168.974,
+"bg": [
+"multi",
+[
+[
+"REFURB",
+92.0
+],
+[
+"REFURB",
+112.0
+],
+[
+"REFURB",
+130.0
+]
+]
+],
+"ov": [
+"tag",
+{
+"html": "资料画面：翻新手机",
+"pos": "bl",
+"small": true
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 168.974,
+"b": 174.484,
+"bg": [
+"multi",
+[
+[
+"HQB",
+60.0
+],
+[
+"HQB",
+90.0
+]
+]
+],
+"ov": [
+"headline",
+{
+"html": "不办执照、不挂招牌的<br><span style=\"color:#F3B35A\">“隐形门店”</span>",
+"center": true
+}
+],
+"label": false,
+"dim": true
+},
+{
+"a": 174.484,
+"b": 179.404,
+"bg": [
+"multi",
+[
+[
+"P_EFFECT",
+47.0
+]
+]
+],
+"ov": [
+"quotecard",
+{
+"text": "按「经营所得」：5% – 35%<br>还可能涉及增值税",
+"sub": "个人所得税法"
+}
+],
+"label": false,
+"dim": true
+},
+{
+"a": 179.404,
+"b": 185.876,
+"bg": [
+"multi",
+[
+[
+"P_DRAFT",
+59.0
+],
+[
+"P_DRAFT",
+67.0
+]
+]
+],
+"ov": [
+"headline",
+{
+"html": "这个空子，<span style=\"color:#E8341F\">被焊死了</span>",
+"center": true
+}
+],
+"label": false,
+"dim": true
+},
+{
+"a": 185.876,
+"b": 191.246,
+"bg": [
+"ground"
+],
+"ov": [
+"headline",
+{
+"html": "跟我<span style=\"color:#F3B35A\">没关系</span>了吧？",
+"center": true
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 191.246,
+"b": 199.276,
+"bg": [
+"multi",
+[
+[
+"P_EFFECT",
+23.0
+],
+[
+"P_EFFECT",
+31.0
+]
+]
+],
+"ov": [
+"headline",
+{
+"html": "背后的<span style=\"color:#F3B35A\">风向</span>",
+"center": true
+}
+],
+"label": false,
+"dim": true
+},
+{
+"a": 199.276,
+"b": 204.296,
+"bg": [
+"ground"
+],
+"ov": [
+"counter",
+{
+"value": 1962,
+"unit": " 万",
+"sub": "2025 年在闲鱼发布技能服务的卖家（研究数据，据 36 氪等报道）"
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 204.296,
+"b": 208.511,
+"bg": [
+"multi",
+[
+[
+"XY20",
+76.0
+],
+[
+"XY20",
+88.0
+]
+]
+],
+"ov": [
+"tag",
+{
+"html": "设计 · 咨询 · 翻译 · 代购",
+"pos": "bl",
+"small": true
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 208.511,
+"b": 215.811,
+"bg": [
+"clip",
+"P_DRAFT",
+31.95
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">原声</span>央视 · 报送规定（征求意见稿）报道 2024-12",
+"pos": "tl",
+"small": true
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 215.811,
+"b": 225.136,
+"bg": [
+"ground"
+],
+"ov": [
+"balance",
+{
+"at": 99,
+"text": "一边照章纳税，一边没人盯着"
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 225.136,
+"b": 228.426,
+"bg": [
+"multi",
+[
+[
+"P_DRAFT",
+50.0
+],
+[
+"P_DRAFT",
+59.0
+]
+]
+],
+"ov": null,
+"label": false,
+"dim": false
+},
+{
+"a": 228.426,
+"b": 232.706,
+"bg": [
+"ground"
+],
+"ov": [
+"balance",
+{
+"at": 0.2
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 232.706,
+"b": 240.906,
+"bg": [
+"clip",
+"P_EFFECT",
+24.45
+],
+"ov": [
+"tag",
+{
+"html": "<span class=\"k\">原声</span>央视《正点财经》· 2026-03",
+"pos": "tl",
+"small": true
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 240.906,
+"b": 245.176,
+"bg": [
+"multi",
+[
+[
+"P_EFFECT",
+39.0
+],
+[
+"P_EFFECT",
+55.0
+]
+]
+],
+"ov": [
+"tag",
+{
+"html": "只要走平台、留流水，<b>全是明账</b>",
+"pos": "bl",
+"small": false
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 245.176,
+"b": 250.296,
+"bg": [
+"ground"
+],
+"ov": [
+"headline",
+{
+"html": "四条<span style=\"color:#F3B35A\">实操建议</span>",
+"center": true
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 250.296,
+"b": 257.696,
+"bg": [
+"ground"
+],
+"ov": [
+"tip",
+{
+"no": 1,
+"title": "既做小生意，又卖过闲置？<br>去 App 里手动剔除",
+"sub": "把卖个人闲置的那几笔，取消勾选"
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 257.696,
+"b": 263.186,
+"bg": [
+"ground"
+],
+"ov": [
+"appshot",
+{
+"imgs": [
+{
+"src": "assets/app_detail.png",
+"iw": 480,
+"hl": [
+[
+18,
+420,
+444,
+84
+]
+],
+"hl_at": [
+0.9
+]
+}
+],
+"w": 440,
+"tag": "平台销售货物收入 → 收入报送明细",
+"tag_at": 0.4,
+"note": "截图来源：腾讯财经报道（示意）"
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 263.186,
+"b": 268.146,
+"bg": [
+"ground"
+],
+"ov": [
+"appshot",
+{
+"imgs": [
+{
+"src": "assets/app_detail.png",
+"iw": 480,
+"hl": [],
+"tick": [
+45,
+462,
+44
+],
+"tick_at": 1.0
+}
+],
+"w": 440,
+"tag": "取消勾选：<b>不按经营所得申报</b>",
+"tag_at": 1.4,
+"note": "示意图 · 截图来源：腾讯财经报道"
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 268.146,
+"b": 271.366,
+"bg": [
+"ground"
+],
+"ov": [
+"tip",
+{
+"no": 2,
+"title": "买大件的凭证<br>千万别删",
+"sub": "订单截图 · 付款记录 · 电子发票"
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 271.366,
+"b": 275.776,
+"bg": [
+"multi",
+[
+[
+"TRADEIN",
+32.0
+],
+[
+"HQB",
+100.0
+]
+]
+],
+"ov": null,
+"label": false,
+"dim": false
+},
+{
+"a": 275.776,
+"b": 281.506,
+"bg": [
+"ground"
+],
+"ov": [
+"appshot",
+{
+"imgs": [
+{
+"src": "assets/app_cost780.jpg",
+"iw": 484,
+"hl": [],
+"hl_at": []
+}
+],
+"w": 440,
+"tag": "凭证在手：成本填上，<b>应纳税所得额变 0</b>",
+"tag_at": 0.8
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 281.506,
+"b": 285.896,
+"bg": [
+"ground"
+],
+"ov": [
+"tip",
+{
+"no": 3,
+"title": "别被流水总额吓懵<br>盯紧「收入净额」",
+"sub": "保留退款记录，按实际交易凭证核对"
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 285.896,
+"b": 291.046,
+"bg": [
+"multi",
+[
+[
+"XY21",
+60.0
+],
+[
+"XY21",
+75.0
+]
+]
+],
+"ov": null,
+"label": false,
+"dim": false
+},
+{
+"a": 291.046,
+"b": 296.596,
+"bg": [
+"ground"
+],
+"ov": [
+"tip",
+{
+"no": 4,
+"title": "想靠线上副业长久赚钱<br>早点把合规账算进去",
+"sub": "把可能的税费成本，算进你的报价"
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 296.596,
+"b": 300.866,
+"bg": [
+"multi",
+[
+[
+"XY20",
+40.0
+],
+[
+"P_EFFECT",
+31.0
+]
+]
+],
+"ov": null,
+"label": false,
+"dim": false
+},
+{
+"a": 300.866,
+"b": 305.876,
+"bg": [
+"ground"
+],
+"ov": [
+"threelines",
+{
+"at": [
+0.1,
+0.3,
+0.5
+],
+"v_delay": 0.2,
+"title": "一句话：对号入座"
+}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 305.876,
+"b": 315.636,
+"bg": [
+"multi",
+[
+[
+"P_EFFECT",
+70.0
+],
+[
+"P_EFFECT",
+60.0
+]
+]
+],
+"ov": [
+"headline",
+{
+"html": "灰色的红利<span style=\"color:#F3B35A\">终有尽头</span>",
+"center": true
+}
+],
+"label": false,
+"dim": true
+},
+{
+"a": 315.636,
+"b": 319.956,
+"bg": [
+"multi",
+[
+[
+"XY20",
+52.0
+],
+[
+"XY26",
+22.0
+]
+]
+],
+"ov": null,
+"label": false,
+"dim": false
+},
+{
+"a": 319.956,
+"b": 328.722,
+"bg": [
+"ground"
+],
+"ov": [
+"mockstat",
+{}
+],
+"label": false,
+"dim": false
+},
+{
+"a": 328.722,
+"b": 333.722,
+"bg": [
+"ground"
+],
+"ov": [
+"endxy",
+{}
+],
+"label": false,
+"dim": false
+}
+],
+"cuts": [
+1.685,
+3.37,
+4.148,
+4.926,
+6.12,
+7.315,
+9.148,
+17.648,
+20.259,
+22.87,
+26.741,
+27.62,
+28.5,
+32.722,
+46.56,
+55.52,
+62.085,
+72.235,
+74.37,
+79.37,
+82.975,
+86.58,
+90.7,
+97.964,
+101.444,
+106.534,
+108.959,
+111.384,
+118.164,
+122.834,
+129.109,
+132.759,
+134.656,
+136.554,
+139.714,
+141.079,
+142.444,
+148.924,
+152.074,
+154.244,
+156.461,
+158.677,
+160.894,
+162.844,
+164.887,
+166.931,
+168.974,
+171.729,
+174.484,
+179.404,
+182.64,
+185.876,
+191.246,
+195.261,
+199.276,
+204.296,
+206.404,
+208.511,
+215.811,
+225.136,
+226.781,
+228.426,
+232.706,
+240.906,
+243.041,
+245.176,
+250.296,
+257.696,
+263.186,
+268.146,
+271.366,
+273.571,
+275.776,
+281.506,
+285.896,
+288.471,
+291.046,
+296.596,
+298.731,
+300.866,
+305.876,
+310.756,
+315.636,
+317.796,
+319.956,
+328.722
+]
+}
