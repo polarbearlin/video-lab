@@ -33,7 +33,7 @@ def ground(path):
 def bg_clip(out, bg, d, i):
     kind = bg[0]
     if kind == 'clip':
-        R.seg_clip(out, V[bg[1]], bg[2], d, zoom=(1.0, 1.06))
+        R.seg_clip(out, V[bg[1]], bg[2], d, zoom=(1.12, 1.16) if bg[1] in ('HBO', 'SAL_HBO') else (1.0, 1.06))   # HBO 素材放大裁掉角上的时间码
     elif kind == 'framed':
         g = os.path.join(OUT, 'ground.jpg')
         if not os.path.exists(g): ground(g)
@@ -44,7 +44,7 @@ def bg_clip(out, bg, d, i):
     elif kind == 'multi':      # 一句话里切 2–3 个画面（同一条或几条新闻片段的不同入点）
         parts, n = [], len(bg[1])
         for k, (key, t_in) in enumerate(bg[1]):
-            o = os.path.join(TMP, f'm{i}_{k}.mp4'); R.seg_clip(o, V[key], t_in, round(d / n, 4) if k < n - 1 else round(d - (n - 1) * round(d / n, 4), 4), zoom=(1.0, 1.05)); parts.append(o)
+            o = os.path.join(TMP, f'm{i}_{k}.mp4'); R.seg_clip(o, V[key], t_in, round(d / n, 4) if k < n - 1 else round(d - (n - 1) * round(d / n, 4), 4), zoom=(1.12, 1.16) if key in ('HBO', 'SAL_HBO') else (1.0, 1.05)); parts.append(o)
         R.concat(parts, out)
     elif kind == 'vframe':     # 竖版素材：模糊铺底 + 中间一张纸边竖卡
         vf = ("[0:v]split[a][b];[a]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,boxblur=28:2,eq=brightness=-0.22:saturation=0.7[bg];"

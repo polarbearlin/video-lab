@@ -338,10 +338,10 @@ const COMP = {
     const st = css(el('div', 'stamp', '卖早了', r), 'left:1250px;top:520px;font-size:96px'); const P = [['买入', 38], ['跌到', 27], ['卖出', 40], ['后来', 202]];
     return u => { const g = cv.getContext('2d'); g.clearRect(0, 0, W, H); set(t, eOut(seg(u, 0, .3)));
       const X = i => [260, 620, 980, 1640][i], Y = v => 930 - v / 215 * 680, at = !p.at ? [.3, 1.6, 3.2, 5.0] : p.at.length === 2 ? [.2, 1.6, ...p.at] : p.at, n = at.filter(a => u >= a).length;
-      if (n === 0) return; const k = n < 4 ? 1 : eInOut(seg(u, at[3], 1.0)); const pts = P.slice(0, n).map((q, i) => [X(i), Y(q[1])]);
+      if (n === 0) return; const k = n < 4 ? 1 : eInOut(seg(u, at[3], .6)); const pts = P.slice(0, n).map((q, i) => [X(i), Y(q[1])]);
       if (n === 4) { pts[3] = [lerp(X(2), X(3), k), lerp(Y(40), Y(202), k)]; }
       line(g, pts, 1, n === 4 ? '#F3B35A' : '#F2E6CE', 9);
-      P.slice(0, n).forEach((q, i) => { const [x, y] = pts[i]; g.fillStyle = i === 2 ? '#E8341F' : '#F2E6CE'; g.beginPath(); g.arc(x, y, 14, 0, 7); g.fill(); g.font = '400 64px Display'; g.fillText(`$${i === 3 ? Math.round(lerp(40, 202, k)) + (k > .99 ? '+' : '') : q[1]}`, x - 50, y - 34); g.font = '900 36px Sans'; g.fillStyle = 'rgba(240,230,210,.75)'; g.fillText(q[0], x - 36, y + 66); });
+      P.slice(0, n).forEach((q, i) => { const [x, y] = pts[i]; g.fillStyle = i === 2 ? '#E8341F' : '#F2E6CE'; g.beginPath(); g.arc(x, y, 14, 0, 7); g.fill(); g.font = '400 64px Display'; g.fillText(`$${i === 3 ? (k > .95 ? '200+' : Math.round(lerp(40, 202, k))) : q[1]}`, x - 50, y - 34); g.font = '900 36px Sans'; g.fillStyle = 'rgba(240,230,210,.75)'; g.fillText(q[0], x - 36, y + 66); });
       if (n >= 4) slam(st, u, at[3] + 1.0, -6); else set(st, 0); }; },
   // 13 岁报税单：自行车抵扣 35 美元
   taxform(r, p) { const pp = css(el('div', 'paper', '', r), 'left:430px;top:110px;width:1060px;height:860px;background:#F4EEDD');
@@ -358,10 +358,10 @@ const COMP = {
   // 菜单板：麦当劳早餐按大盘选
   mcd(r, p) { const pp = css(el('div', 'paper', '', r), 'left:360px;top:120px;width:1200px;height:820px;background:#2A1E16;color:#F2E6CE;border:12px solid #F3B35A');
     css(el('div', 'L', '巴菲特的早餐菜单', pp), 'left:60px;top:40px;font:900 64px Serif;color:#F3B35A');
-    const R = [['$3.17', '大盘涨了', '培根鸡蛋芝士饼'], ['$2.95', '平平稳稳', '香肠鸡蛋芝士'], ['$2.61', '大盘跌了', '两块香肠饼']].map(([pr, m, f], i) => css(el('div', 'L', `<span style="font:400 90px Display;color:#F3B35A">${pr}</span><span style="font:900 50px Sans;margin-left:50px">${m}</span><div style="font:700 34px Sans;color:rgba(240,230,210,.6);margin-top:-8px">${f}</div>`, pp), `left:60px;top:${180 + i * 190}px;padding:6px 20px;border-radius:8px`));
+    const R = [['$3.17', '大盘涨了', '培根鸡蛋芝士饼'], ['$2.95', '大盘跌了', '香肠鸡蛋芝士'], ['$2.61', '手头不宽裕', '两块香肠饼']].map(([pr, m, f], i) => css(el('div', 'L', `<span style="font:400 90px Display;color:#F3B35A">${pr}</span><span style="font:900 50px Sans;margin-left:50px">${m}</span><div style="font:700 34px Sans;color:rgba(240,230,210,.6);margin-top:-8px">${f}</div>`, pp), `left:60px;top:${180 + i * 190}px;padding:6px 20px;border-radius:8px`));
     const sr = css(el('div', 'src', '据 HBO 纪录片《成为沃伦·巴菲特》（2017）', r), '');
     return u => { set(pp, eOut(seg(u, 0, .3)), `rotate(-1deg) translateY(${(1 - eOut(seg(u, 0, .4))) * 60}px)`); R.forEach((e, i) => set(e, eOut(seg(u, .3 + i * .25, .3))));
-      const k = seg(u, p.at || 1.5, .4); R[2].style.background = k > 0 ? `rgba(232,52,31,${.55 * eOut(k)})` : 'transparent'; set(sr, eOut(seg(u, .3, .3))); }; },
+      const k = seg(u, p.at || 1.5, .4); R[1].style.background = k > 0 ? `rgba(232,52,31,${.55 * eOut(k)})` : 'transparent'; set(sr, eOut(seg(u, .3, .3))); }; },
   // 五罐可乐
   coke(r, p) { const C = [...Array(5)].map((_, i) => css(el('div', 'L', '<div style="width:150px;height:270px;border-radius:24px;background:linear-gradient(90deg,#9E1010,#E0281E 40%,#B01515);box-shadow:0 20px 40px rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;font:400 46px Display;color:#fff;writing-mode:vertical-rl">Cola</div>', r), `left:${360 + i * 250}px;top:330px`));
     const t = css(el('div', 'big serif', '每天 5 罐', r), 'left:0;right:0;text-align:center;top:110px;font-size:96px'), q = css(el('div', 'tag', '“我身体里四分之一都是可口可乐。”', r), 'left:50%;top:700px;font-size:52px');
@@ -400,7 +400,7 @@ const COMP = {
     const t = p.title ? css(el('div', 'big serif', p.title, r), 'left:0;right:0;text-align:center;top:150px;font-size:80px') : null;
     return u => { if (t) set(t, eOut(seg(u, 0, .3))); W2.forEach((e, i) => pop(e, u, (p.at || [.2, 1.0, 1.8])[i], `rotate(${i % 2 ? 2 : -2}deg)`)); }; },
   endbf(r) { const t = css(el('div', 'big serif', '北极熊吃海豹', r), 'left:0;right:0;text-align:center;top:200px;font-size:120px'), q = css(el('div', 'tag', '如果只能学他一件事，你会学哪一件？评论区聊聊。', r), 'left:50%;top:400px');
-    const cr = css(el('div', 'L', ['配乐：Suno 定制纯音乐', '新闻画面版权归 euronews、Africanews、C-SPAN、HBO 等原播出机构，仅作评论引用', '数据：伯克希尔股东信、《福布斯》；财富曲线为公开估算，示意', '纪念沃伦·巴菲特（1930–2026）'].join('<br>'), r), 'left:80px;right:80px;top:580px;text-align:center;font:700 30px Sans;line-height:1.7;color:rgba(240,230,210,.7)');
+    const cr = css(el('div', 'L', ['配乐：Suno 定制纯音乐', '新闻画面版权归 euronews、ACM、Benzinga、The Star、法新社、C-SPAN、HBO 等原播出机构，仅作评论引用', '数据：伯克希尔股东信、《福布斯》；财富曲线为公开估算，示意', '纪念沃伦·巴菲特（1930–2026）'].join('<br>'), r), 'left:80px;right:80px;top:580px;text-align:center;font:700 30px Sans;line-height:1.7;color:rgba(240,230,210,.7)');
     return u => { set(t, eOut(seg(u, 0, .4))); set(q, eOut(seg(u, .4, .3)), 'translateX(-50%)'); set(cr, eOut(seg(u, .8, .4))); }; },
   // 大画布：从纺织厂到万亿帝国，镜头一路横移
   empire(r, p) { const world = css(el('div', 'L', null, r), 'width:4200px;height:1080px;transform-origin:0 0'), cv = canvas(world, 4200, 1080);

@@ -60,7 +60,7 @@ def line(p, i):
 
 # 原声：(份, 句) 之后插入：(素材键, 原片起, 原片止, 中文字幕, 原话, 画面标签)；剪接点在两句之间静音的中点
 BITES = {
-    (1, 10): ('D_ACM', 0.0, 4.45, '“我爱我做的事，就算要倒贴钱我也愿意干——别告诉股东。”',
+    (1, 10): ('D_ACM', 0.0, 4.45, '“我爱我做的事。就算要倒贴钱，我也愿意干。可别告诉股东。”',
               "I love what I do. I mean, I would do this if I had to pay to do it, but don't tell the shareholders that.", '巴菲特 · 采访（ACM 讣告新闻）'),
     (1, 36): ('HBO', 2091.70, 2094.95, '“这让我非常生气，于是我就开始买更多的股票。”',
               'And that made me very mad, so I just started buying more stock.', '巴菲特 · HBO《成为沃伦·巴菲特》'),
@@ -68,11 +68,11 @@ BITES = {
               'Charlie Munger has had a big impact on me in moving me toward looking for wonderful companies at fair prices rather than fair companies at wonderful prices.', '巴菲特 · HBO《成为沃伦·巴菲特》'),
     (1, 60): ('SAL_HBO', 353.85, 359.85, '“让公司亏钱，我可以理解；让公司的名誉受损，哪怕一丝一毫，我绝不留情。”',
               'Lose money for the firm and I will be understanding. Lose a shred of reputation for the firm and I will be ruthless.', '巴菲特 · 1991 年国会作证（HBO《成为沃伦·巴菲特》）'),
-    (1, 65): ('D_ACM', 59.35, 70.25, '“您在奥马哈这栋房子住了多久？”“五十多年吧。”“想过换栋大房子吗？”“没有，我在这儿挺开心。”',
+    (1, 65): ('D_ACM', 59.35, 70.25, '“您在奥马哈这栋房子住了多久？——五十多年吧。想过换栋大房子吗？——没有，我在这儿挺开心。”',
               "You live in the same house… for how long now? — A little over 50 years. — Ever tempted to build one of those bigger houses? — No, I'm happy where I am.", '巴菲特 · 采访'),
-    (1, 67): ('HBO', 256.80, 266.30, '“3.17 美元是培根鸡蛋芝士饼。不过今天早上大盘跌了，我就不点 3.17 了，点 2.95 那份。”',
+    (1, 67): ('HBO', 256.65, 266.30, '“3.17 美元是培根鸡蛋芝士饼。不过今天早上大盘跌了，我就不点 3.17 了，点 2.95 那份。”',
               "317 is a bacon, egg and cheese biscuit. But the market's down this morning, so I think I'll pass up the 317 and go with the 295.", '巴菲特 · HBO《成为沃伦·巴菲特》'),
-    (1, 72): ('HBO', 1353.75, 1365.95, '“我办公室里，你看不到内布拉斯加大学的学位，也看不到哥伦比亚大学的硕士学位，但能看到卡耐基课程那张小证书。”',
+    (1, 72): ('HBO', 1353.60, 1365.95, '“我办公室里，你看不到内布拉斯加大学的学位，也看不到哥伦比亚大学的硕士学位，但能看到卡耐基课程那张小证书。”',
               "In my office, you will not see the degree I got from the University of Nebraska… But you'll see the little award certificate I got from the Dale Carnegie course.", '巴菲特 · HBO《成为沃伦·巴菲特》'),
     (1, 73): ('D_ACM', 70.20, 76.30, '“成功是得到你想要的，幸福是想要你得到的。”',
               'Success is getting what you want and happiness is wanting what you get.', '巴菲特'),
@@ -152,6 +152,9 @@ def build_subs():
         L = byp[p]
         for i, x in enumerate(L):
             a, b = g(p, x['start']), g(p, x['end']) + 0.15
+            for pc in PIECES:          # 句子起点落进原声段的，挪到原声之后
+                if pc[0] == 'bite' and (pc[4] - 0.05 <= a < pc[4] + pc[3] - pc[2] + BGAP or a < pc[4] < b - 1.0):
+                    a = pc[4] + pc[3] - pc[2] + BGAP
             if i + 1 < len(L):
                 b = min(b, g(p, L[i + 1]['start']) - 0.05)
             cs = chunks(disp(x['text']))
