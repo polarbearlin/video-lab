@@ -18,7 +18,7 @@ VO = {p: os.path.join(VOD, f'narrator_part{p}.mp3') for p in PARTS}
 # ---------------- 素材（Dailymotion 上新闻机构官方账号，见 素材/来源表.md）----------------
 V = {k: f'video/{v}.mp4' for k, v in dict(
     D_EU='death_euronews', D_ACM='death_acm', D_AFR='death_africanews', D_BZ='death_benzinga', TRIB='tributes_star',
-    OMAHA='omaha_afp_2013', ABEL='abel_benzinga', KIP='advice_kiplinger', SAL='SALOMON_CSPAN', SAL_HBO='SALOMON_HBO',
+    OMAHA='omaha_afp_2013', ABEL='abel_benzinga', KIP='advice_kiplinger', SAL='SALOMON_CSPAN', SAL_HBO='SALOMON_HBO', SAL169='SALOMON_HBO_169',
     HBO='HBO_DOC', RULE1='RULE1_HBO', DON='DONATE_HBO', ADV='ADVICE', CRASH='CRASH5').items()}
 
 VO_LEN = {p: float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', VO[p]],
@@ -66,7 +66,7 @@ BITES = {
               'And that made me very mad, so I just started buying more stock.', '巴菲特 · HBO《成为沃伦·巴菲特》'),
     (1, 44): ('HBO', 2350.40, 2360.15, '“芒格对我影响很大，让我转向用合理的价格买伟大的公司，而不是用便宜的价格买一般的公司。”',
               'Charlie Munger has had a big impact on me in moving me toward looking for wonderful companies at fair prices rather than fair companies at wonderful prices.', '巴菲特 · HBO《成为沃伦·巴菲特》'),
-    (1, 60): ('SAL_HBO', 353.85, 359.85, '“让公司亏钱，我可以理解；让公司的名誉受损，哪怕一丝一毫，我绝不留情。”',
+    (1, 60): ('SAL169', 353.85, 359.85, '“让公司亏钱，我可以理解；让公司的名誉受损，哪怕一丝一毫，我绝不留情。”',
               'Lose money for the firm and I will be understanding. Lose a shred of reputation for the firm and I will be ruthless.', '巴菲特 · 1991 年国会作证（HBO《成为沃伦·巴菲特》）'),
     (1, 65): ('D_ACM', 59.35, 70.25, '“您在奥马哈这栋房子住了多久？——五十多年吧。想过换栋大房子吗？——没有，我在这儿挺开心。”',
               "You live in the same house… for how long now? — A little over 50 years. — Ever tempted to build one of those bigger houses? — No, I'm happy where I am.", '巴菲特 · 采访'),

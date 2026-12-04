@@ -92,7 +92,7 @@ B = [
     (L(51), L(53), M(('D_ACM', 30.0), ('HBO', 4442.0)), tag('<span class="k">1993</span>用伯克希尔股票买下德克斯特鞋业', small=True)),
     (L(54), L(55), ('ground',), doc('ltr2014_p26.png', [[1074, 985, 253, 26], [172, 1013, 138, 26]], '“最糟糕的一笔，是<b>德克斯特鞋业</b>。”', 1060, SRC14, focus=[760, 1000], tr_x=360)),
     (L(56), None, ('ground',), hl('钱亏了可以认，<span style="color:#F3B35A">底线不能丢</span>')),
-    (L(57), L(60), M(('SAL_HBO', 197.0), ('SAL_HBO', 312.0), ('SAL_HBO', 205.0)), tag('<span class="k">1991.09.04</span>美国国会听证 · 所罗门兄弟丑闻', small=True)),
+    (L(57), L(60), M(('SAL169', 197.0), ('SAL169', 312.0), ('SAL169', 205.0)), tag('<span class="k">1991.09.04</span>美国国会听证 · 所罗门兄弟丑闻', small=True)),
     bite(4),
     (L(61), None, H(3682.0), hl('名声，永远比钱<span style="color:#F3B35A">难赚</span>')),
     (L(62), L(63), ('ground',), hl('面子？')),
