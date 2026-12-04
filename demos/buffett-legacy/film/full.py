@@ -62,6 +62,10 @@ def line(p, i):
 BITES = {
     (1, 10): ('D_ACM', 0.0, 4.45, '“我爱我做的事，就算要倒贴钱我也愿意干——别告诉股东。”',
               "I love what I do. I mean, I would do this if I had to pay to do it, but don't tell the shareholders that.", '巴菲特 · 采访（ACM 讣告新闻）'),
+    (1, 36): ('HBO', 2091.70, 2094.95, '“这让我非常生气，于是我就开始买更多的股票。”',
+              'And that made me very mad, so I just started buying more stock.', '巴菲特 · HBO《成为沃伦·巴菲特》'),
+    (1, 44): ('HBO', 2350.40, 2360.15, '“芒格对我影响很大，让我转向用合理的价格买伟大的公司，而不是用便宜的价格买一般的公司。”',
+              'Charlie Munger has had a big impact on me in moving me toward looking for wonderful companies at fair prices rather than fair companies at wonderful prices.', '巴菲特 · HBO《成为沃伦·巴菲特》'),
     (1, 60): ('SAL_HBO', 353.85, 359.85, '“让公司亏钱，我可以理解；让公司的名誉受损，哪怕一丝一毫，我绝不留情。”',
               'Lose money for the firm and I will be understanding. Lose a shred of reputation for the firm and I will be ruthless.', '巴菲特 · 1991 年国会作证（HBO《成为沃伦·巴菲特》）'),
     (1, 65): ('D_ACM', 59.35, 70.25, '“您在奥马哈这栋房子住了多久？”“五十多年吧。”“想过换栋大房子吗？”“没有，我在这儿挺开心。”',
@@ -79,9 +83,9 @@ for (p, i), b in BITES.items():
     CUT[p].append(((line(p, i)['end'] + line(p, nxt)['start']) / 2, i, b))
 
 # ---------------- 时间线 ----------------
-COLD, TITLE, GAP, BGAP = 0.0, 0.0, 0.25, 0.30
+COLD, TITLE, GAP, BGAP = 3.1, 0.0, 0.25, 0.30   # 冷开场：股东大会“女士们先生们，沃伦·巴菲特先生”
 PIECES = []    # ('vo', 份, 源起, 源止, 全片起) / ('bite', 键, 源起, 源止, 全片起, 中文, 原话, 标签)
-t = 0.0
+t = COLD
 for p in PARTS:
     a = 0.0
     for c, i, (key, b0, b1, zh, en, lab) in sorted(CUT[p]):
@@ -143,7 +147,7 @@ def chunks(text, maxn=17):
 
 
 def build_subs():
-    subs = []
+    subs = [(0.1, 2.95, '“女士们先生们，沃伦·巴菲特先生。”\\N{\\fs26\\c&HB4B4B4&}Ladies and gentlemen, Mr. Warren E. Buffett.')]
     for p in PARTS:
         L = byp[p]
         for i, x in enumerate(L):
@@ -173,7 +177,7 @@ def build_subs():
 # ---------------- 声音 ----------------
 def build_audio(path):
     import score
-    speech = []
+    speech = [(R.src_path(V['D_EU']), 0.0, 2.9, 0.0, -17.0, False)]      # 冷开场原声
     for pc in PIECES:
         if pc[0] == 'vo':
             speech.append((VO[pc[1]], pc[2], pc[3], pc[4], -16.0, True))
@@ -197,7 +201,7 @@ def build_audio(path):
     for c in cues[:-1]:
         c['fade_out'] = 0.8
         c.setdefault('fade_in', 0.35)
-    drops = []
+    drops = [(0.0, 3.0, 0.05, 0.3, 0.6)]      # 冷开场原声下压低配乐
     for pc in PIECES:
         if pc[0] == 'bite':
             drops.append((pc[4] - 0.3, pc[4] + pc[3] - pc[2] + 0.3, 0.3, 0.3, 0.7))
