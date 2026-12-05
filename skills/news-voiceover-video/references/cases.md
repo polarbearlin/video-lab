@@ -59,13 +59,36 @@
 
 ## 四、这个云环境里找素材，哪些路通
 
+### 找素材的优先顺序（用户定的）
+1. **先走免费的路自己下**：央视网、Dailymotion、archive.org、新闻网页 / 政府网截图、PDF 原件、Wikimedia。图片基本都在这一步解决。
+2. **免费下不到才用 TikHub**（付费 API，用户给 TikHub 主要是怕下不了）：YouTube、抖音、快手、TikTok、Instagram、小红书（按笔记链接）。先确定要用哪几条，**只对真正用上的片段调用**，不批量乱下。每次请求不到半美分，失败的请求不扣费，一期控制在几毛钱以内。
+3. **都下不到**：B 站、微博只当线索，换平台找同一条新闻；非要用就在用户 Mac 上下。真没有真实画面，才考虑 API易 生图（花钱先问）。
+
+### TikHub 用法（2026-12 实测）
+密钥存在环境的 Network secrets 里（主机 `api.tikhub.io`，代理自动加 `Authorization: Bearer`），直接 `curl https://api.tikhub.io/api/v1/...` 就行，命令里不写密钥。接口文档：`https://api.tikhub.io/openapi.json`（每个接口描述末尾有“示例”参数；报 400 时先用示例参数试，分清是参数问题还是接口问题）。余额：`/api/v1/tikhub/user/get_user_info`。
+
+| 平台 | 搜索 / 取详情 | 下载 | 备注 |
+|---|---|---|---|
+| YouTube | `youtube/web/search_video`；`youtube/web_v2/get_video_streams_v2?video_id=` | ✓ | 链接会 302 跳转，`curl -L`；`adaptive_formats` 里 itag 137 = 1080p 视频流（另配音频流）；v1 的 `get_video_streams` 不带链接 |
+| 抖音 | `douyin/search/fetch_video_search_v2`（POST JSON：keyword、cursor、sort_type） | ✓ | `video.play_addr.url_list[0]` |
+| 快手 | `kuaishou/app/search_comprehensive?keyword=` | ✓ 1080×1920 | |
+| TikTok | `tiktok/app/v3/fetch_video_search_result`（keyword、offset、count、sort_type、publish_time、region） | ✓ | 用 `play_addr.url_list`，别用正则捞 .mp4（会捞到背景音乐）；偶发 400，重试 |
+| Instagram | `instagram/v2/search_reels?keyword=` | ✓ 720p | 用 `video_versions[0].url` |
+| 小红书 | 搜索接口目前报 400；`xiaohongshu/app_v2/get_video_note_detail?note_id=` | ✓ 720×1280 | 让用户发笔记链接 |
+| B 站 | `bilibili/web/fetch_general_search`、`fetch_one_video`、`fetch_video_playurl` | ✗ | 视频 CDN 拒绝云端 IP（Akamai 403 / EdgeOne 567）。换镜像主机重试会被安全检查判成绕过限制，**不要试** |
+| 微博 | `weibo/web_v2/fetch_realtime_search` | ✗ 403 | 同上，不要加请求头硬试 |
+| X / 西瓜 | 搜索报错 / 结果里没有视频 ID | 未验证 | |
+
+### 各来源现状
+
 | 来源 | 状态 | 用法 |
 |---|---|---|
-| YouTube | ✗ 云端 IP 要求登录验证 | 不用 |
+| YouTube | 直连 ✗（云端 IP 要求登录验证）；TikHub ✓ | 见上表 |
+| 抖音 / 快手 / TikTok / Instagram / 小红书 | TikHub ✓ | 见上表 |
 | Dailymotion | ✓ | `scripts/dms.py` 搜索；yt-dlp `-S res:1080` |
 | archive.org | ✓（大文件慢，20 分钟一个 1.5 GB） | `scripts/ia_get.py`；先看 metadata 选最小的 mp4 |
 | 央视网 | ✓ 只有 480p | `scripts/cctv_search.py`；裁字幕条 |
-| B 站 | 搜索 ✓，视频下载 403 | 只能拿标题当线索 |
+| B 站 / 微博 | 搜索 ✓，视频下载被拒（含 TikHub 给的链接） | 只当线索；要用就在用户 Mac 上下 |
 | Wikimedia Commons | 时好时坏（429） | 带 UA、每次请求间隔 4 秒 |
 | 新闻网页、政府网 | ✓（澎湃 403） | `scripts/shot_pages.mjs` 全页截图 + 图片列表；`scripts/doc_shot.mjs` 按短语截文档 |
 | PDF 原始文件 | ✓ | `pdftoppm` 出图、`pdftotext -bbox-layout` 找坐标 |
